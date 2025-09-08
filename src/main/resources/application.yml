@@ -1,0 +1,11 @@
+jwt:
+  secret: "mySecretKeyForJWTTokenGenerationThatIsAtLeast256BitsLongForHS256Algorithm"
+  expiration: 3600000 # 1?? (???)
+
+logging:
+  level:
+    com.example.jwt.security: DEBUG
+    org.springframework.security: DEBUG
+
+server:
+  port: 8080
